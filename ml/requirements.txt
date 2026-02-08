@@ -1,0 +1,16 @@
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+numpy
+opencv-python
+scikit-image
+Pillow
+segmentation-models-pytorch
+albumentations
+requests
+onnx
+onnxruntime
+scikit-learn
+matplotlib
